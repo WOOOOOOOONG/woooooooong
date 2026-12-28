@@ -1,4 +1,4 @@
-### 만든 것
+### 개인 프로젝트
 
 | 프로젝트 | 설명 | 스택 |
 |:---------|:-----|:-----|
@@ -6,7 +6,7 @@
 | [**realty-yield**](https://realty-yield.com/) | 부동산 수익률 시뮬레이터 + AI 리포트 | PHP · Laravel · Gemini API |
 | [**auto-cut**](https://github.com/WOOOOOOOONG/auto-cut) | 게임 영상 자동 컷편집 + AI 보이스오버 | Python · ffmpeg · Claude CLI |
 
-### 업무에서 개발한 것
+### 업무 프로젝트
 
 - **안심번호 통합 서비스**: 4개 프로젝트의 로직을 Java/Spring 단일 서비스로 통합, 가용 번호 500 → 50,000건
 - **건물 검색 서비스**: 건축물 데이터 800만 건 정제, OpenSearch 기반 통합 검색
