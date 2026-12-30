@@ -1,20 +1,18 @@
-### 개인 프로젝트
+Java/Spring, PHP/Laravel 백엔드 개발자입니다.
+
+### 프로젝트
 
 | 프로젝트 | 설명 | 스택 |
-|:---------|:-----|:-----|
-| [**SmokingMap**](https://smoking-map.com/) | 흡연·비흡연자 모두를 위한 흡연구역 지도 | Python · FastAPI · React |
-| [**realty-yield**](https://realty-yield.com/) | 부동산 수익률 시뮬레이터 + AI 리포트 | PHP · Laravel · Gemini API |
-| [**auto-cut**](https://github.com/WOOOOOOOONG/auto-cut) | 게임 영상 자동 컷편집 + AI 보이스오버 | Python · ffmpeg · Claude CLI |
+|:--|:--|:--|
+| [흡연맵](https://smoking-map.com/) | 내 주변 흡연구역 지도 | Python, FastAPI, React |
+| [부동산 계산기](https://realty-yield.com/) | 대출·세금 계산, 실거래가 조회, AI 리포트 | JavaScript, Cloudflare |
+| [auto-cut](https://github.com/WOOOOOOOONG/auto-cut) | 게임 영상 컷편집, 보이스오버 대본 생성 | Python, ffmpeg, Claude Code |
+| [MiniMoom](https://github.com/WOOOOOOOONG/minimoom) | 창 배치를 저장하고 단축키로 되돌리는 macOS 메뉴바 앱 | Swift |
 
-### 업무 프로젝트
+### 경력
 
-- **안심번호 통합 서비스**: 4개 프로젝트의 로직을 Java/Spring 단일 서비스로 통합, 가용 번호 500 → 50,000건
-- **건물 검색 서비스**: 건축물 데이터 800만 건 정제, OpenSearch 기반 통합 검색
-- **대용량 테이블 교체**: PK 없는 6억 건 테이블을 운영 중 교체, 조회 20초 → 3초
-- **PHP 8.5 전환**: 1,675개 파일을 4일 만에 운영 반영, Blue/Green 배포 도입
-
-### 기술
-
-Java · Spring Boot · PHP · Laravel · Python · FastAPI · MySQL · OpenSearch · AWS · Docker
-
-[포트폴리오](https://woooooooong.github.io/)
+| 회사 | 기간 |
+|:--|:--|
+| H2O Hospitality | 2026.08 ~ 재직 중 |
+| 두꺼비세상 (피터팬의 좋은방구하기) | 2023.03 ~ 2026.07 |
+| Fujitsu Korea (Solution) | 2020.06 ~ 2022.08 |
